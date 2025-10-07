@@ -1,0 +1,398 @@
+[
+  {
+    "titulo": "Bohemian Rhapsody",
+    "artista": "Queen",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/fJ9rUzIMcZQ"
+  },
+  {
+    "titulo": "Eso, Eso, Eso",
+    "artista": "El Chavo del 8",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/U4Csi__djzc?playlist=U4Csi__djzc"
+  },
+  {
+    "titulo": "Te Quiero Para Mi",
+    "artista": "Trigo Limpio",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/x2vkgvuVjsA?playlist=x2vkgvuVjsA"
+  },
+  {
+    "titulo": "Hasta Viejitos",
+    "artista": "Alejandro González ft. Carlos Vives",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/sa3f6TNC4G8?playlist=sa3f6TNC4G8"
+  },
+  {
+    "titulo": "Si no te hubieras ido",
+    "artista": "Maná",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/Xzyk4-2DvIg?playlist=Xzyk4-2DvIg"
+  },
+  {
+    "titulo": "Estoy Aquí",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/2LdMMk8V3V8"
+  },
+  {
+    "titulo": "Antología",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/MCH1tA-6JWs"
+  },
+  {
+    "titulo": "Un Poco de Amor",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/cKSEM06liZQ"
+  },
+  {
+    "titulo": "Quiero",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/SgzyDDZXjjY"
+  },
+  {
+    "titulo": "Te Necesito",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/iLyqbzIqPp0"
+  },
+  {
+    "titulo": "Vuelve",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/U6rCndMUdtQ"
+  },
+  {
+    "titulo": "Te Espero Sentada",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/BmSGYTpffGQ"
+  },
+  {
+    "titulo": "Pies Descalzos, Sueños Blancos",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/EnuY-NMwCsM"
+  },
+  {
+    "titulo": "Pienso en Ti",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/EATrnOlc9es"
+  },
+  {
+    "titulo": "Dónde Estás Corazón?",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/sY0hy3f1FRM"
+  },
+  {
+    "titulo": "Se Quiere, Se Mata",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/Ulvvuk9DxoI"
+  },
+  {
+    "titulo": "Ciega, Sordomuda",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/R9XkK5fzgyE"
+  },
+  {
+    "titulo": "Si Te Vas",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/s9olRUD4APo"
+  },
+  {
+    "titulo": "Inevitable",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/KvsC0FXhAwU"
+  },
+  {
+    "titulo": "Ojos Así",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/G0DYW8cshxo"
+  },
+  {
+    "titulo": "Moscas en la Casa",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/vtsE5L3Powc"
+  },
+  {
+    "titulo": "Suerte (Whenever, Wherever)",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/a8Rwz6zBJSE"
+  },
+  {
+    "titulo": "Underneath Your Clothes",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/41z3FqQ5V2w"
+  },
+  {
+    "titulo": "Te Aviso, Te Anuncio (Tango)",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/DGvXRpaTC9U"
+  },
+  {
+    "titulo": "Rules",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/mwWtf8KMDMQ"
+  },
+  {
+    "titulo": "The One",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/WrGjA-BXckk"
+  },
+  {
+    "titulo": "Ready for the Good Times",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/yHitVHx9Rqg"
+  },
+  {
+    "titulo": "Fool",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/A-E1dAGz2sc"
+  },
+  {
+    "titulo": "Te Dejo Madrid",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/pDCh7V4SsP0"
+  },
+  {
+    "titulo": "Poem to a Horse",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/I1Bcb5eZ2ec"
+  },
+  {
+    "titulo": "En Tus Pupilas",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/fIybAGF1KKs"
+  },
+  {
+    "titulo": "La Pared",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/gjm39I8gCJc"
+  },
+  {
+    "titulo": "La Tortura",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/3a0bCdmlxak"
+  },
+  {
+    "titulo": "Obtén un Sí",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/PZ0cBGoK-3U"
+  },
+  {
+    "titulo": "Día Especial",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/OnGtJ9DJgqg"
+  },
+  {
+    "titulo": "Escondite Inglés",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/AwxNfgvglb8"
+  },
+  {
+    "titulo": "No",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/Au7q4wMc75k"
+  },
+  {
+    "titulo": "Las de la Intuición",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/Igo7GYVOhFE"
+  },
+  {
+    "titulo": "Día de Enero",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/4y7V4IOcfSg"
+  },
+  {
+    "titulo": "Lo Imprescindible",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/_T_K4DxWYhU"
+  },
+  {
+    "titulo": "How Do You Do",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/m9Km9XgMNgw"
+  },
+  {
+    "titulo": "Illegal",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/2_K8Zns3s9A"
+  },
+  {
+    "titulo": "Hips Don’t Lie",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/OZUzX4kbtDU"
+  },
+  {
+    "titulo": "Animal City",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/7MnE6HN_nzI"
+  },
+  {
+    "titulo": "Don’t Bother",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/MjRRQdnOR-A"
+  },
+  {
+    "titulo": "Dreams for Plans",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/pkrOze_XWZk"
+  },
+  {
+    "titulo": "Hey You",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/jo2-V8vLO58"
+  },
+  {
+    "titulo": "Costume Makes the Clown",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/rcVstcGm-vY"
+  },
+  {
+    "titulo": "She Wolf",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/Fno-Akxow_c"
+  },
+  {
+    "titulo": "Did It Again",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/fiSn3IOYkgw"
+  },
+  {
+    "titulo": "Long Time",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/Vythi8_upEA"
+  },
+  {
+    "titulo": "Why Wait",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/Jo3v61B138o"
+  },
+  {
+    "titulo": "Good Stuff",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/bvqOfCp7NEw"
+  },
+  {
+    "titulo": "Men in This Town",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/OtfP19CE3GE"
+  },
+  {
+    "titulo": "Gypsy",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/ISZDrJ8DAf8"
+  },
+  {
+    "titulo": "Mon Amour",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/5jweRymqYd4"
+  },
+  {
+    "titulo": "Sale el Sol",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/eiTQzaCJfOc"
+  },
+  {
+    "titulo": "Antes de las Seis",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/D4KhLZ9SAzU"
+  },
+  {
+    "titulo": "Gordita",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/jIoCKvW2JTU"
+  },
+ {
+    "titulo": "Nigga",
+    "artista": "En Este Mundo No Seria Feliz",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/NlQKeMGWWvg"
+  },
+ {
+    "titulo": "Nigga",
+    "artista": "Te Quiero",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/3Q17EsvN5M"
+  },
+{
+    "titulo": "Nigga",
+    "artista": "Sin Tu Amor",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/xUJBbe3bmBM"
+  },
+{
+    "titulo": "Nigga",
+    "artista": "Luna",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/fXgIqT6CVhc"
+  },
+{
+    "titulo": "Nigga",
+    "artista": "Dime Si Te Vas Con El",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/7sI59IX20YA"
+  },
+{
+    "titulo": "Porta",
+    "artista": "La Bella Y La Bestia",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/l5wj30L6hsE"
+  },
+  {
+    "titulo": "Addicted to You",
+    "artista": "Shakira",
+    "tipo": "mp3",
+    "contenido": "https://www.youtube-nocookie.com/embed/MtA4_MDdAQ0"
+  }
+]

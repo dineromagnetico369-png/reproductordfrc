@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Indexar Canciones</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background-color: #e0f7fa; }
+    h1, h2 { text-align: center; }
+    .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+    input, button, textarea { width: 100%; padding: 10px; margin: 10px 0; font-size: 16px; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box; }
+    button { background-color: #007bff; color: white; cursor: pointer; }
+    .output-container { margin-top: 20px; display: none; }
+    textarea { height: 200px; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎵 Indexar Canción</h1>
+    <input type="text" id="titulo" placeholder="Título de la canción" />
+    <input type="text" id="artista" placeholder="Nombre del artista" />
+    <input type="text" id="contenido" placeholder="URL de YouTube o código de inserción (embed)" />
+    <button onclick="generarJSON()">Añadir Canción y Generar JSON</button>
+    
+    <div id="output" class="output-container">
+      <h2>Paso Final: Actualiza tu archivo <code>canciones.json</code></h2>
+      <p>Copia todo el texto de abajo y reemplaza el contenido de tu archivo <code>canciones.json</code>.</p>
+      <textarea id="json-output" readonly></textarea>
+      <button onclick="copiarAlPortapapeles()">Copiar Texto</button>
+    </div>
+  </div>
+
+  <script>
+    async function generarJSON() {
+      const titulo = document.getElementById('titulo').value.trim();
+      const artista = document.getElementById('artista').value.trim();
+      const contenido = document.getElementById('contenido').value.trim();
+
+      if (titulo === '' || artista === '' || contenido === '') {
+        alert("Por favor completa todos los campos.");
+        return;
+      }
+
+      // 1. Obtener las canciones actuales del archivo JSON
+      let cancionesActuales = [];
+      try {
+        const response = await fetch('canciones.json?v=' + new Date().getTime());
+        if (response.ok) {
+            cancionesActuales = await response.json();
+        } else {
+            console.log("El archivo canciones.json no existe o está vacío. Se creará uno nuevo.");
+        }
+      } catch (e) {
+         console.log("Error cargando el JSON, se empezará de cero.");
+      }
+      
+      // 2. Añadir la nueva canción
+      const tipo = contenido.startsWith('<iframe') ? 'embed' : 'youtube';
+      const nuevaCancion = { titulo, artista, tipo, contenido };
+      cancionesActuales.push(nuevaCancion);
+
+      // 3. Generar y mostrar el nuevo JSON
+      // JSON.stringify con 'null, 2' lo formatea de manera legible
+      const nuevoContenidoJSON = JSON.stringify(cancionesActuales, null, 2);
+      
+      const outputContainer = document.getElementById('output');
+      const jsonTextarea = document.getElementById('json-output');
+      jsonTextarea.value = nuevoContenidoJSON;
+      outputContainer.style.display = 'block';
+
+      alert('✅ JSON generado. Ahora copia el texto y pégalo en tu archivo canciones.json.');
+    }
+
+    function copiarAlPortapapeles() {
+        const jsonTextarea = document.getElementById('json-output');
+        jsonTextarea.select();
+        document.execCommand('copy');
+        alert('¡Texto copiado al portapapeles!');
+    }
+  </script>
+</body>
+</html>
